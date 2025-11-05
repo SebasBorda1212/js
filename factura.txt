@@ -1,0 +1,10 @@
+FACTURA
+
+Cliente: Maria Gomez
+Producto: Azucar 1kg
+Cantidad: 3
+Precio Unitario: $3800
+
+Subtotal: $11400
+IVA (19%): $2166
+TOTAL: $13566
